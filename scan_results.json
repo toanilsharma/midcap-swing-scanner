@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T18:12:12.148340+05:30",
+  "updated_at": "2026-12-03T18:23:42.467326+05:30",
   "market_ok": true,
   "signals": [],
   "watchlist": [
@@ -540,7 +540,7 @@
     "prev_close": 25670.0,
     "chg_pct": -0.08,
     "last_bar_date": "2026-12-03",
-    "as_of_ist": "2026-12-03T18:12:12.148356+05:30",
+    "as_of_ist": "2026-12-03T18:23:42.467341+05:30",
     "breadth_above_sma50": 61,
     "breadth_above_sma200": 47,
     "universe_size": 100,
