@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:37:52.175158+05:30",
+  "updated_at": "2027-01-01T23:49:22.669501+05:30",
   "market_ok": true,
   "signals": [
     {
@@ -597,7 +597,7 @@
     "prev_close": 25309.9,
     "chg_pct": -0.14,
     "last_bar_date": "2027-01-01",
-    "as_of_ist": "2027-01-01T23:37:52.175173+05:30",
+    "as_of_ist": "2027-01-01T23:49:22.669518+05:30",
     "breadth_above_sma50": 37,
     "breadth_above_sma200": 39,
     "universe_size": 100,
